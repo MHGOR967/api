@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: social-video-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: API_KEY
+        generateValue: true
+      - key: MAX_FILE_SIZE_MB
+        value: "200"
